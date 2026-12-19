@@ -68,6 +68,7 @@
 ### Backup
 - [Arq](https://www.arqbackup.com/) - Encrypted backups to Amazon, Dropbox, Google, OneDrive, etc.
 - [Carbon Copy Cloner](http://bombich.com) - Create incremental and fully bootable backups of your Mac to external storage.
+- [nodh](https://nodh.dev) - Plain-file incremental backups in Rust with BLAKE3 verification, S3-compatible storage support, and offline search across unplugged drives. [![Open-Source Software][OSS Icon]](https://github.com/uttam-gelot/nodh) ![Freeware][Freeware Icon]
 
 ### Chat Clients
 
